@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f0;color:#183f37;font:15px -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;display:grid;grid-template-columns:49% 51%}
+.hero{position:sticky;top:0;height:100vh;height:100svh;background:linear-gradient(transparent 58%,#092823e6),url(fuji.webp) center/cover;color:white}
+header,.row,strong,#stats,#actions,.next,.numbers{display:flex;align-items:center;justify-content:space-between}
+header{padding: max(28px,env(safe-area-inset-top)) 6% 0;color:#123b33}
+strong{font:bold italic 23px Arial;letter-spacing:-1px;gap:8px}
+button{font:inherit;font-size:13px;background:none;color:inherit;border:0;font-weight:bold;cursor:pointer;padding:10px 0;touch-action:manipulation}
+button:active{opacity:.7}
+#mode{background:#fff9e9ed;padding:9px 15px;border-radius:22px}
+.caption{position:absolute;bottom:7%;left:7%}
+small{letter-spacing:3px;font:bold 12px Arial;letter-spacing:3px;color:#ffdc95}
+h1{font-size:clamp(26px,3.6vw,60px);margin:12px 0}
+main{align-self:center;padding:44px 9%}
+article{max-width:620px;margin:auto}
+h2{font-size:21px;margin:0}
+#info{font-size:12px;color:#64776c;font-weight:500}
+.numbers{margin:22px 0 16px;align-items:baseline}
+b{font-family:Arial,sans-serif}
+.numbers b{font-size:52px;letter-spacing:-2px}
+.numbers span{color:#697970}
+.numbers em{font:bold 24px Arial;color:#d75620}
+.track{background:#dfe3d8;border-radius:8px;height:10px;position:relative;margin:0 6px}
+.track div{background:#ed7336;height:100%;border-radius:8px}
+i{position:absolute;width:14px;height:14px;background:#c4cec0;top:-2px;border-radius:50%;transform:translateX(-50%);border:2px solid #faf8f0}
+.done{background:#ed7336}
+.current{width:21px;height:21px;top:-6px;box-shadow:0 0 0 1px #ed7336;border-width:4px}
+.ends{font-size:12px;margin-top:12px}
+.next{background:#e9eddf;padding:16px;border-radius:14px;justify-content:start;gap:10px;margin:21px 0 26px;font-weight:bold}
+.next span{margin-left:auto;font-size:13px}
+.next b{font-size:21px}
+svg{vertical-align:middle}
+#stats>div{width:33%;text-align:center;font-size:12px;color:#526961}
+#stats>div+div{border-left:1px solid #d9dfd5}
+#stats b{display:inline-block;color:#183f37;font-size:24px;margin-top:7px}
+#actions{gap:10px;margin:25px 0 32px;padding-bottom:29px;border-bottom:1px solid #d9dfd5}
+.primary,.secondary{border-radius:13px;padding:16px 10px;font-size:15px;flex:1;text-align:center}
+.primary{background:#174e41;color:white}
+.secondary{border:1px solid #abbcb1;flex:none;padding-inline:18px}
+#gallery,.album{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.tile{padding:0;text-align:left;overflow:hidden}
+.scene{display:grid;place-items:center;aspect-ratio:1.35;background:url(fuji.webp);background-size:225%;border-radius:12px;margin:6px 0 9px;color:white}
+.locked{background-color:#395047a6;background-blend-mode:multiply;filter:saturate(.45)}
+dialog{border:none;background:#faf8f0;color:inherit;border-radius:22px;width:min(92%,490px);padding:26px;line-height:1.7;overflow-wrap:anywhere}
+dialog::backdrop{background:#092620aa}
+form{float:right}form button{font-size:26px;padding:0 4px}
+dialog .primary{display:block;width:100%;margin:12px 0}
+dialog p{font-size:14px}
+label,input{display:block;width:100%;margin:8px 0}
+input{font-size:16px;padding:10px}
+a{color:inherit}
+@media(max-width:800px){
+body{display:block}.hero{position:relative;height:clamp(310px,46svh,540px);background-position:center 39%}
+header{padding-top:max(17px,env(safe-area-inset-top))}strong{font-size:19px}strong svg{width:34px}
+.caption{bottom:11%;left:6%;font-size:13px}h1{margin:6px 0}
+main{position:relative;background:#faf8f0;margin-top:-20px;border-radius:22px 22px 0 0;padding:20px 6% 42px}
+h2{font-size:18px}.numbers{margin:8px 0 14px}.numbers b{font-size:42px}
+.next{margin:16px 0 20px;padding:13px;font-size:14px;gap:6px}
+#actions{margin:20px 0;padding-bottom:20px}#stats b{font-size:21px}
+}
